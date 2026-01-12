@@ -1,0 +1,16 @@
+{
+  "name": "tx_arc",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "ethers": "^6.16.0",
+    "https-proxy-agent": "^7.0.6",
+    "p-limit": "^7.2.0",
+    "readline-sync": "^1.4.10"
+  }
+}
