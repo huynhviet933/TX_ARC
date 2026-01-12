@@ -1,4 +1,6 @@
 # TX_ARC
+![6262733140380028388 (1)](https://github.com/user-attachments/assets/08969be0-858e-45d2-8ee5-dcaf2c2819fa)
+
 Chức Năng CHính ; 
 Auto send Token USDC , EURC Mạng ARC 
 Check Ví 
